@@ -20,7 +20,8 @@ name: AI disclosure enforcement
 on:
   schedule:
     # Run daily at 22:00 UTC.
-    - cron: '30 15 * * *'
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
 
 permissions:
   pull-requests: write
