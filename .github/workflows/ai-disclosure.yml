@@ -20,7 +20,7 @@ name: AI disclosure enforcement
 on:
   schedule:
     # Run daily at 22:00 UTC.
-    - cron: '0 22 * * *'
+    - cron: '30 15 * * *'
 
 permissions:
   pull-requests: write
