@@ -32,7 +32,7 @@ concurrency:
 
 jobs:
   check_pull_requests:
-    if: github.repository == 'apache/arrow'
+    if: github.repository == 'Reranko05/Arrow-workflow-Testing'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
